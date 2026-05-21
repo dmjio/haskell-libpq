@@ -148,7 +148,9 @@ import qualified Foreign.Concurrent as FC
 import GHC.Conc ( -- threadWaitRead
                  threadWaitWrite)
 import System.Posix.Types ( Fd(..) )
+#if !MIN_VERSION_base(4,17,0)
 import Data.List ( foldl' )
+#endif
 import System.IO ( Handle )
 
 #if __GLASGOW_HASKELL__ >= 611

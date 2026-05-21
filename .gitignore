@@ -3,3 +3,4 @@ Database/PQ.hs
 *.hi
 *.o
 dist
+/dist-newstyle/
